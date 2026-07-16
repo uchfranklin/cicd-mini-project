@@ -1,0 +1,1 @@
+package com.example.app; import org.junit.jupiter.api.Test; class AppTest {@Test void t(){}}
